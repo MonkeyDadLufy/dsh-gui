@@ -1,0 +1,67 @@
+{
+  "appId": "ai.deepseek.harness.gui",
+  "productName": "DeepSeek Harness",
+  "copyright": "Copyright © 2026 DeepSeek AI",
+  "directories": {
+    "output": "dist"
+  },
+  "files": [
+    "main.js",
+    "package.json"
+  ],
+  "extraResources": [
+    {
+      "from": "runtime/lib",
+      "to": "runtime/lib"
+    },
+    {
+      "from": "runtime/config",
+      "to": "runtime/config"
+    },
+    {
+      "from": "runtime/node_modules",
+      "to": "runtime/node_modules"
+    },
+    {
+      "from": "runtime/package.json",
+      "to": "runtime/package.json"
+    },
+    {
+      "from": "runtime/README.md",
+      "to": "runtime/README.md"
+    },
+    {
+      "from": "runtime/README.zh.md",
+      "to": "runtime/README.zh.md"
+    },
+    {
+      "from": "node",
+      "to": "node"
+    }
+  ],
+  "win": {
+    "icon": "build/icon.png",
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      },
+      {
+        "target": "portable",
+        "arch": ["x64"]
+      }
+    ],
+    "artifactName": "${productName}-${version}-${arch}.${ext}"
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "DeepSeek Harness"
+  },
+  "portable": {
+    "artifactName": "${productName}-${version}-portable-${arch}.${ext}"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "deepseek-harness-gui",
+  "productName": "DeepSeek Harness",
+  "version": "0.1.0-rc.5",
+  "description": "DeepSeek Harness desktop GUI for Windows — the dsh web runtime in a native window.",
+  "main": "main.js",
+  "author": "DeepSeek AI",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "pack:win": "electron-builder --win --x64"
+  },
+  "devDependencies": {
+    "electron": "^43.4.0",
+    "electron-builder": "^26.15.3",
+    "sharp": "^0.35.3"
+  }
+}
